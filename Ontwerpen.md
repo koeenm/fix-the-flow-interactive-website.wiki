@@ -2,6 +2,8 @@
 
 Hier beschrijf ik mijn ontwerp fase
 
+Het is de bedoeling dat ik een interactieve website ga maken. Om die interactie op papier te krijgen en zo een idee te vormen hoe het er uit gaat zien, maak ik een wireflow.
+
 ## Wireflow
 
 Een wireflow bestaat uit meerdere wireframes die samen een geheel vormen. Ik ben nu bezig met een stappenplan te maken voor mensen die niet weten hoe ze zich kunnen aanmelden bij een initiatief. Dus eigenlijk maak ik een stappenplan in een stappenplan, omdat een wireflow eigenlijk gewoon een soort stappenplan is.
