@@ -71,3 +71,12 @@ closeBtn.addEventListener("click", function() {
 ```
 
 Dit zorgt ervoor dat wanneer je op de hulp knop klikt, het stappenplan zich opent en wanneer je op de sluit knop klikt het stappenplan zich weer sluit.
+
+Ik ga meerdere stappen toevoegen dus heb ik 'step1' staan. Je kan nu al naar stap 2 toe gaan, maar dan werkt de sluit knop niet meer, en dan word de achtergrond ofwel 'backdrop' twee keer toegepast. Dus de achtergrond word dan twee keer zo donker.
+
+``` CSS
+::backdrop {
+    background-color: black;
+    opacity: 0.5;
+}
+```
