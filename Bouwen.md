@@ -84,7 +84,9 @@ Ik ga meerdere stappen toevoegen dus heb ik 'step1' staan. Je kan nu al naar sta
 
 Om een specifieke id te linken met de javascript gebruikt je document.getElementById, dit zorgt ervoor dat je op een id focust. Anders gebruik je bijvoorbeeld querySelector, maar dan gebruik je een button. Wat dan betekent dat je elke button op de pagina dezelfde functie geeft.
 
-Ook maak ik gebruik van een Dialog. Ik heb een tijd terug het hier al met Dorien over gehad, en nu kon ik het eindelijk toepassen. Ik heb nog even samen met Dorien gezeten over hoe je precies de 'Modal' ofwel de Dialog kon tonen en weer weg kon laten. Ook heb ik gebruik gemaakt van de [css-tricks website](https://css-tricks.com/video-screencasts/150-hey-designers-know-one-thing-javascript-recommend/), dit was een guide voor complete beginners die net met javascript beginnen, al had ik een aantal andere dingen nodig dan de dingen die hier uiteindelijk werden beschreven begreep ik hierdoor wel de 'structuur' van hoe het javascript er ongeveer uit zou moeten komen te zien.
+Ook maak ik gebruik van een Dialog. Ik heb een tijd terug het hier al met Dorien over gehad, en nu kon ik het eindelijk toepassen. Ik heb nog even samen met Dorien gezeten over hoe je precies de 'Modal' ofwel de Dialog kon tonen en weer weg kon laten. 
+
+Om te starten met javascript heb ik gebruik gemaakt van de [css-tricks website](https://css-tricks.com/video-screencasts/150-hey-designers-know-one-thing-javascript-recommend/), dit was een guide voor complete beginners die net met javascript beginnen, al had ik een aantal andere dingen nodig dan de dingen die hier uiteindelijk werden beschreven begreep ik hierdoor wel de 'structuur' van hoe het javascript er ongeveer uit zou moeten komen te zien.
 
 Dit doe je door 
 ``` JS
