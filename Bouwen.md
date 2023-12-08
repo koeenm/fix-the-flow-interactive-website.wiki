@@ -60,6 +60,7 @@ const closeBtn = document.getElementById('close');
 
 Daarna heb ik een EventListener toegevoegd met een click functie:
 
+``` JS
 helpBtn.addEventListener("click", function() {
     step1.showModal();
 });
@@ -67,5 +68,6 @@ helpBtn.addEventListener("click", function() {
 closeBtn.addEventListener("click", function() {
     step1.close();
 });
+```
 
 Dit zorgt ervoor dat wanneer je op de hulp knop klikt, het stappenplan zich opent en wanneer je op de sluit knop klikt het stappenplan zich weer sluit.
