@@ -15,3 +15,7 @@ In onderstaande foto is mijn wireflow te zien. Het laat zien hoe het stappenplan
 ![wireflow stappenplan de hallen](https://github.com/koeenm/fix-the-flow-wireflow/assets/144009715/5f6e83d4-8e5b-40fa-9efc-f969468ff1b1)
 
 Voor de kaartjes maak ik gebruik van grid. En om de kaartjes in het scherm te tonen en weer weg te laten maak ik gebruik van Javascript.
+
+![breakdownschets stappenplan](https://github.com/koeenm/fix-the-flow-interactive-website/assets/144009715/7b9ce62f-34bc-4049-aadb-6cc8410b7c9b)
+
+Ik heb samen met Dorien bovenstaande breakdowns schets gemaakt. 
