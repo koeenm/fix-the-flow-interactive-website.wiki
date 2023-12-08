@@ -8,6 +8,11 @@ Dit wil ik maken door bovenaan een knop te maken, die voor iedereen duidelijk is
 
 User Story: Als bezoeker wil ik een stappenplan zodat ik begrijp hoe ik me kan aanmelden bij een initiatief.
 
+## Micro interactie
+
+Ik wil een stappenplan gaan maken. Wanneer je op de hulpknop linksboven klikt, dan moet er een pop-up tevoorschijn komen waar de eerste stap tevoorschijn komt, daarnaast moet de optie komen om het stappenplan te sluiten, en om naar de volgende stap te gaan klikken.
+Dit moet je kunnen doen door middel van het gebruik van javascript. Met een dialog kan je een pop-up maken.
+
 ## Criteria
 
 Deze opdracht is done als:
