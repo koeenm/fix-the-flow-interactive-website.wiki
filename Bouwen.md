@@ -49,6 +49,8 @@ Hier is te zien hoe mijn stappenplan pop-up kaart in elkaar zit, en een deel van
     }
 ```
 
+## Javascript
+
 Om de pop-up te laten zien heb ik voor het eerst javascript gebruikt.
 
 Als eerste heb ik variabelen gelinkt met delen uit mijn html:
@@ -78,5 +80,28 @@ Ik ga meerdere stappen toevoegen dus heb ik 'step1' staan. Je kan nu al naar sta
 ::backdrop {
     background-color: black;
     opacity: 0.5;
-}
 ```
+
+Om een specifieke id te linken met de javascript gebruikt je document.getElementById, dit zorgt ervoor dat je op een id focust. Anders gebruik je bijvoorbeeld querySelector, maar dan gebruik je een button. Wat dan betekent dat je elke button op de pagina dezelfde functie geeft.
+
+Ook maak ik gebruik van een Dialog. Ik heb een tijd terug het hier al met Dorien over gehad, en nu kon ik het eindelijk toepassen. Ik heb nog even samen met Dorien gezeten over hoe je precies de 'Modal' ofwel de Dialog kon tonen en weer weg kon laten.
+
+Dit doe je door 
+``` JS
+showModal();
+```
+en
+``` JS
+close();
+```
+
+Dit is anders dan normaal, aangezien je normaal gewoon 
+``` JS
+Add 
+```
+en
+``` JS
+Remove 
+```
+kan gebruiken
+
