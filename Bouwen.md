@@ -1,3 +1,71 @@
 ## Inleiding
 
-Ik heb er voor gekozen de website die we al hadden opnieuw, maar wel na te bouwen. 
+Ik heb er voor gekozen de website die we al hadden opnieuw, maar wel na te bouwen. Bij de font-family heb ik ook fallbacks ingesteld, voor het geval de browser niet de geimporteerde lettertype ondersteunt.
+
+## Custom properties
+
+In de root zet ik properties voor de kleuren en mijn lettertype. 
+
+``` CSS
+:root {
+    --primary-color: #46aa64;
+    --secondary-color: #0a3250;
+    --tertiaire-color: #ffffff;
+    --main-font: "AvantGardeGothicMedium", arial, Helvetica, sans-serif;
+  }
+```
+
+Ik maak een pop-up voor het stappenplan. En om het stappenplan vorm te laten geven zoals het in mijn wireflow staat, gebruik in een grid layout. Ook nest ik al mijn css, zodat je makkelijk hele stukken css weg kan klikken.
+
+Hier is te zien hoe mijn stappenplan pop-up kaart in elkaar zit, en een deel van mijn css nesting.
+
+``` CSS
+.step-guide {
+    margin: 25vh auto;
+    width: 75vw;
+    height: 60vh;
+    border: 0.15em solid black;
+
+    opacity: 1;
+    transition-duration: 0.3s;
+
+    grid-template-areas: 
+    "linksboven . rechtsboven"
+    ". midden rechtsmidden"
+    ". middenonder.";
+    grid-template-columns: 10vw 55vw 10vw;
+    grid-template-rows: 10vh 40vh 10vh;
+    align-items: center;
+    text-align: center;
+
+    overflow: hidden;
+
+    h2 {
+        grid-area: linksboven;
+    }
+
+    .close {
+        grid-area: rechtsboven;
+    }
+```
+
+Om de pop-up te laten zien heb ik voor het eerst javascript gebruikt.
+
+Als eerste heb ik variabelen gelinkt met delen uit mijn html:
+
+``` JS
+const helpBtn = document.getElementById('help-button');
+const closeBtn = document.getElementById('close');
+```
+
+Daarna heb ik een EventListener toegevoegd met een click functie:
+
+helpBtn.addEventListener("click", function() {
+    step1.showModal();
+});
+
+closeBtn.addEventListener("click", function() {
+    step1.close();
+});
+
+Dit zorgt ervoor dat wanneer je op de hulp knop klikt, het stappenplan zich opent en wanneer je op de sluit knop klikt het stappenplan zich weer sluit.
