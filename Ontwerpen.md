@@ -13,3 +13,5 @@ User Story: Als bezoeker wil ik een stappenplan zodat ik begrijp hoe ik me kan a
 In onderstaande foto is mijn wireflow te zien. Het laat zien hoe het stappenplan voor het aanmelden bij een initiatief te gebruiken is. Ik heb beschreven wat elk scherm is en wat er gebeurt wanneer je op de aangevinkte knop klikt.
 
 ![wireflow stappenplan de hallen](https://github.com/koeenm/fix-the-flow-wireflow/assets/144009715/5f6e83d4-8e5b-40fa-9efc-f969468ff1b1)
+
+Voor de kaartjes maak ik gebruik van grid. En om de kaartjes in het scherm te tonen en weer weg te laten maak ik gebruik van Javascript.
