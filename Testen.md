@@ -24,3 +24,5 @@ Nazneen, uit het tweede jaar, heeft ook mijn website en interactie getest. Zij l
 Dus dan kan ik daar het overzicht van alle initiatieven zetten, met een hulpknop waarbij je het stappenplan kan vinden.
 
 Sammy heeft ook mijn site getest. Ik had hem alleen wel al een keer laten zien aan haar. Dus zij wist wel al waar je de hulp kon vinden. Maar daarbij zei ze wel hardop dat ze naar een hulp knop aan het zoeken was wat wel aanduid dat ze er op een andere manier naar aan het zoeken was dan de vorige testers.
+
+Eenmaal dat het stappenplan geopend was vond iedereen dat deze heel duidelijk en overzichtelijk was. Sammy kwam nog met het idee om een knop te maken om terug naar de vorige stap te gaan, dat was ik zelf ook al van plan. En om op de stappen te kunnen klikken, die onderaan in beeld te zien zijn waardoor je nog makkelijker door het stappenplan kan navigeren. Hier heb ik ook al aan gedacht maar ik weet nog niet zo goed hoe dat in zijn werking zou gaan.
