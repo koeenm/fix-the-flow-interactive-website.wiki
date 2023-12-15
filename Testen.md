@@ -14,7 +14,7 @@ Rick liet me nog weten een gebruikerstest te laten doen door klasgenoten, om te 
 
 Op mijn website moeten gebruikers kunnen vinden hoe ze zich, door middel van een soort stappenplan, bij een initiatief aan kunnen sluiten.
 
-Om je je dan goed in te beelden voor deze taak: Als bewoner van Amsterdam West zijn er verschillende initiatieven in de buurt die evenementen organiseren. Wanneer je een initiatief bent tegen gekomen die jou leuk lijkt wil je je hierbij aansluiten, maar je weet niet hoe dat moet, dus wil je erachter komen hoe je je bij een initiatief kan aansluiten.
+Om je je dan goed in te beelden voor deze taak: Als bewoner van Amsterdam West zijn er verschillende initiatieven in de buurt die evenementen organiseren. Wanneer je een initiatief bent tegen gekomen die jou leuk lijkt wil je je hierbij aansluiten, maar je weet niet hoe dat moet, dus wil je hulp om erachter te komen hoe je je bij een initiatief kan aansluiten.
 
 ### Test
 
