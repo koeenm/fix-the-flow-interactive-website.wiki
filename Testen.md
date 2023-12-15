@@ -10,6 +10,12 @@ Rick liet me nog weten een gebruikerstest te laten doen door klasgenoten, om te 
 
 ## Gebruikerstest
 
+### Inleiding
+
 Op mijn website moeten gebruikers kunnen vinden hoe ze zich, door middel van een soort stappenplan, bij een initiatief aan kunnen sluiten.
 
 Om je je dan goed in te beelden voor deze taak: Als bewoner van Amsterdam West zijn er verschillende initiatieven in de buurt die evenementen organiseren. Wanneer je een initiatief bent tegen gekomen die jou leuk lijkt wil je je hierbij aansluiten, maar je weet niet hoe dat moet, dus wil je erachter komen hoe je je bij een initiatief kan aansluiten.
+
+### Test
+
+Ik heb mijn site/interactie laten testen door Nadira. Ik kwam erachter dat het onduidelijk was waar je voor de hulp kon zoeken. Het was een icoontje linksboven, en het was onduidelijk dat je er op kon klikken. De eerste optie waar Nadira voor zocht was op het initiatief kopje klikken, alleen is die niet voor dit doel bedoelt. Dit moet ik duidelijker aangeven.
