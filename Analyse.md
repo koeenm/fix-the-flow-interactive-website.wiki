@@ -28,3 +28,5 @@ Misschien in plaats van de hulp knop linksbovenaan, een kopje maken met veelgest
 En een idee is om ook nog een knop te maken om een stap terug te gaan.
 
 Ook nog toevoegen dat je buiten de dialog kan klikken om hem te sluiten.
+
+Misschien is het een idee om screenshots bij het stappenplan te zetten om het te verduidelijken.
