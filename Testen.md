@@ -19,3 +19,6 @@ Om je je dan goed in te beelden voor deze taak: Als bewoner van Amsterdam West z
 ### Test
 
 Ik heb mijn site/interactie laten testen door Nadira. Ik kwam erachter dat het onduidelijk was waar je voor de hulp kon zoeken. Het was een icoontje linksboven, en het was onduidelijk dat je er op kon klikken. De eerste optie waar Nadira voor zocht was op het initiatief kopje klikken, alleen is die niet voor dit doel bedoelt. Dit moet ik duidelijker aangeven. Het stappenplan zelf was wel heel duidelijk en overzichtelijk dus als je hem eenmaal had gevonden was het goed.
+
+Nazneen, uit het tweede jaar, heeft ook mijn website en interactie getest. Zij liep tegen hetzelfde probleem aan als Nadira. Ze ging zoeken bij de initiatief kop. Ze zei dat ze niet goed het scenario had gelezen, maar ik vind dat ik dat zelf niet goed heb aangegeven. Ze stelde voor dat wanneer je op het initiatief kopje klikt, je daar naar toe wordt gestuurd, en daar alle informatie en initiatieven vind. 
+Dus dan kan ik daar het overzicht van alle initiatieven zetten, met een hulpknop waarbij je het stappenplan kan vinden.
