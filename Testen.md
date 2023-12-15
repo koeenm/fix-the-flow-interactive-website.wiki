@@ -7,3 +7,9 @@ Rick en Daan uit het tweedejaar hebben naar mijn eerste javascript en micro inte
 Daarnaast zei Daan dat ik alvast de content zou kunnen maken voor de volgende stappen, ook al heb ik daar nog niet veel content voor, dit is omdat het altijd handig is extra content te hebben, ook al staat er nog niet heel veel.
 
 Rick liet me nog weten een gebruikerstest te laten doen door klasgenoten, om te kijken of het fijner is om dus buiten het stappenplan te kunnen klikken om het stappenplan te laten sluiten. Dat maakt het wel toegankelijker natuurlijk want je kan nu makkelijker het stappenplan sluiten, door middel van 'quality of life'.
+
+## Gebruikerstest
+
+Op mijn website moeten gebruikers kunnen vinden hoe ze zich, door middel van een soort stappenplan, bij een initiatief aan kunnen sluiten.
+
+Om je je dan goed in te beelden voor deze taak: Als bewoner van Amsterdam West zijn er verschillende initiatieven in de buurt die evenementen organiseren. Wanneer je een initiatief bent tegen gekomen die jou leuk lijkt wil je je hierbij aansluiten, maar je weet niet hoe dat moet, dus wil je erachter komen hoe je je bij een initiatief kan aansluiten.
