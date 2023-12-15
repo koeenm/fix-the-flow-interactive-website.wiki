@@ -26,3 +26,5 @@ Deze opdracht is done als:
 Misschien in plaats van de hulp knop linksbovenaan, een kopje maken met veelgestelde vragen, om daarin de vraag/scenario te zetten. Aangezien je nu wel op hulp klikt maar het nog niet echt duidelijk is waarbij je dan hulp gaat krijgen.
 
 En een idee is om ook nog een knop te maken om een stap terug te gaan.
+
+Ook nog toevoegen dat je buiten de dialog kan klikken om hem te sluiten.
