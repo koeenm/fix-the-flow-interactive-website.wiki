@@ -20,3 +20,7 @@ Deze opdracht is done als:
 * Je hebt een interactie gecodeerd en het proces en eindresultaat gedocumenteerd in de Readme
 * Je hebt een code/design review gedaan, issues aangemaakt en de feedback verwerkt
 * Je hebt een user test gedaan en de test gedocumenteerd in de wiki
+
+### Toevoegingen
+
+Misschien in plaats van de hulp knop linksbovenaan, een kopje maken met veelgestelde vragen, om daarin de vraag/scenario te zetten. Aangezien je nu wel op hulp klikt maar het nog niet echt duidelijk is waarbij je dan hulp gaat krijgen.
