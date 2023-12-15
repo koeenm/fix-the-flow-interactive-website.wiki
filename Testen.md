@@ -18,4 +18,4 @@ Om je je dan goed in te beelden voor deze taak: Als bewoner van Amsterdam West z
 
 ### Test
 
-Ik heb mijn site/interactie laten testen door Nadira. Ik kwam erachter dat het onduidelijk was waar je voor de hulp kon zoeken. Het was een icoontje linksboven, en het was onduidelijk dat je er op kon klikken. De eerste optie waar Nadira voor zocht was op het initiatief kopje klikken, alleen is die niet voor dit doel bedoelt. Dit moet ik duidelijker aangeven.
+Ik heb mijn site/interactie laten testen door Nadira. Ik kwam erachter dat het onduidelijk was waar je voor de hulp kon zoeken. Het was een icoontje linksboven, en het was onduidelijk dat je er op kon klikken. De eerste optie waar Nadira voor zocht was op het initiatief kopje klikken, alleen is die niet voor dit doel bedoelt. Dit moet ik duidelijker aangeven. Het stappenplan zelf was wel heel duidelijk en overzichtelijk dus als je hem eenmaal had gevonden was het goed.
