@@ -26,3 +26,13 @@ Dus dan kan ik daar het overzicht van alle initiatieven zetten, met een hulpknop
 Sammy heeft ook mijn site getest. Ik had hem alleen wel al een keer laten zien aan haar. Dus zij wist wel al waar je de hulp kon vinden. Maar daarbij zei ze wel hardop dat ze naar een hulp knop aan het zoeken was wat wel aanduid dat ze er op een andere manier naar aan het zoeken was dan de vorige testers.
 
 Eenmaal dat het stappenplan geopend was vond iedereen dat deze heel duidelijk en overzichtelijk was. Sammy kwam nog met het idee om een knop te maken om terug naar de vorige stap te gaan, dat was ik zelf ook al van plan. En om op de stappen te kunnen klikken, die onderaan in beeld te zien zijn waardoor je nog makkelijker door het stappenplan kan navigeren. Hier heb ik ook al aan gedacht maar ik weet nog niet zo goed hoe dat in zijn werking zou gaan.
+
+## Feedback, Feedforward, Progressive disclosure
+
+![Screenshot 2023-12-18 102632](https://github.com/koeenm/fix-the-flow-interactive-website/assets/144009715/004fd770-547c-4f2e-9a84-dd2944152e2a)
+
+Op mijn website is er een stappenplan functie. Er is een duidelijke knop met tekst erop: 'Klik hier'. En de vraag: hoe sluit ik mij aan bij een initiatief? Hierdoor weet je dat wanneer je op de knop klikt, je kan verwachten dat je dan hulp krijgt, of in dit geval een stappenplan die je hulp geeft.
+
+![Screenshot 2023-12-18 102642](https://github.com/koeenm/fix-the-flow-interactive-website/assets/144009715/a559695b-b30c-4487-bb51-eda507e07987)
+
+Hierna kan je op de knop 'volgende stap' klikken om naar de volgende stap te gaan. En op de 'sluiten' knop klikken of op Escape klikken om het stappenplan weer te verlaten. 
