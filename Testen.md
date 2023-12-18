@@ -1,4 +1,3 @@
-## Inleiding
 
 ## Feedback
 
@@ -29,10 +28,22 @@ Eenmaal dat het stappenplan geopend was vond iedereen dat deze heel duidelijk en
 
 ## Feedback, Feedforward, Progressive disclosure
 
-![Screenshot 2023-12-18 102632](https://github.com/koeenm/fix-the-flow-interactive-website/assets/144009715/004fd770-547c-4f2e-9a84-dd2944152e2a)
+### Inleiding
+
+In dit stuk beschrijf ik de feedback, feedforward en progressive disclosure. Dit valt in 3 principes:
+* Keep users in control
+Hierbij zorg je ervoor dat de gebruiker duidelijk begrijpt dat wanneer je A doet, je B krijgt. 
+* Provide a natural next step
+Hierbij kijk je naar wat de volgende interactie voor de gebruiker is. Design hier goede support voor.
+* Progressive disclosure
+Als laatste krijgt de gebruiker een keuze. Wanneer deze keuze is genomen, geef de gebruiker dan meer informatie.
+
+Dit is allemaal te vinden in mijn interactie. Als eerste krijg je een duidelijke knop, vervolgens krijg je meer informatie. Met duidelijke opties om naar de volgende stap te gaan, of het stappen plan te verlaten.
+
+![image](https://github.com/koeenm/fix-the-flow-interactive-website/assets/144009715/ee53da6f-f93d-4ce1-8477-551e15a233f1)
 
 Op mijn website is er een stappenplan functie. Er is een duidelijke knop met tekst erop: 'Klik hier'. En de vraag: hoe sluit ik mij aan bij een initiatief? Hierdoor weet je dat wanneer je op de knop klikt, je kan verwachten dat je dan hulp krijgt, of in dit geval een stappenplan die je hulp geeft.
 
-![Screenshot 2023-12-18 102642](https://github.com/koeenm/fix-the-flow-interactive-website/assets/144009715/a559695b-b30c-4487-bb51-eda507e07987)
+![image](https://github.com/koeenm/fix-the-flow-interactive-website/assets/144009715/81e267c7-fe5d-4e19-91a2-42ae258f97db)
 
-Hierna kan je op de knop 'volgende stap' klikken om naar de volgende stap te gaan. En op de 'sluiten' knop klikken of op Escape klikken om het stappenplan weer te verlaten. 
+Hierna kan je op de knop 'volgende stap' klikken om naar de volgende stap te gaan. En op de 'sluiten' knop klikken of op Escape klikken om het stappenplan weer te verlaten. Ook kan je buiten de pop-up klikken om hem te sluiten.
