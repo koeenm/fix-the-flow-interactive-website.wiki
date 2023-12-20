@@ -31,11 +31,11 @@ Eenmaal dat het stappenplan geopend was vond iedereen dat deze heel duidelijk en
 ### Inleiding
 
 In dit stuk beschrijf ik de feedback, feedforward en progressive disclosure. Dit valt in 3 principes:
-* Keep users in control
+* Keep users in control <br>
 Hierbij zorg je ervoor dat de gebruiker duidelijk begrijpt dat wanneer je A doet, je B krijgt. 
-* Provide a natural next step
+* Provide a natural next step <br>
 Hierbij kijk je naar wat de volgende interactie voor de gebruiker is. Design hier goede support voor.
-* Progressive disclosure
+* Progressive disclosure <br>
 Als laatste krijgt de gebruiker een keuze. Wanneer deze keuze is genomen, geef de gebruiker dan meer informatie.
 
 Dit is allemaal te vinden in mijn interactie. Als eerste krijg je een duidelijke knop, vervolgens krijg je meer informatie. Met duidelijke opties om naar de volgende stap te gaan, of het stappen plan te verlaten.
