@@ -42,8 +42,10 @@ Dit is allemaal te vinden in mijn interactie. Als eerste krijg je een duidelijke
 
 ![image](https://github.com/koeenm/fix-the-flow-interactive-website/assets/144009715/ee53da6f-f93d-4ce1-8477-551e15a233f1)
 
-Op mijn website is er een stappenplan functie. Er is een duidelijke knop met tekst erop: 'Klik hier'. En de vraag: hoe sluit ik mij aan bij een initiatief? Hierdoor weet je dat wanneer je op de knop klikt, je kan verwachten dat je dan hulp krijgt, of in dit geval een stappenplan die je hulp geeft.
+Op mijn website is er een stappenplan functie. Er is een duidelijke knop met tekst erop: 'Klik hier'. En de vraag: hoe sluit ik mij aan bij een initiatief? Hierdoor weet je dat wanneer je op de knop klikt, je kan verwachten dat je dan hulp krijgt, of in dit geval een stappenplan die je hulp geeft. Deze knop is feedforward, de gebruiker weet dat hij iets krijgt wanneer hij op deze knop klikt.
 
 ![image](https://github.com/koeenm/fix-the-flow-interactive-website/assets/144009715/81e267c7-fe5d-4e19-91a2-42ae258f97db)
 
-Hierna kan je op de knop 'volgende stap' klikken om naar de volgende stap te gaan. En op de 'sluiten' knop klikken of op Escape klikken om het stappenplan weer te verlaten. Ook kan je buiten de pop-up klikken om hem te sluiten.
+Hierna kan je op de knop 'volgende stap' klikken om naar de volgende stap te gaan. En op de 'sluiten' knop klikken of op Escape klikken om het stappenplan weer te verlaten. Ook kan je buiten de pop-up klikken om hem te sluiten. 
+
+Dit stappenplan is een soort van progressive disclosure, omdat niet alle informatie op een scherm word weergeven, maar de informatie word opgedeeld en de informatie gaat steeds 'dieper' naarmate je verder door het stappenplan gaat.
